@@ -1,0 +1,21 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #0b0f1a;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 50px;
+  background: linear-gradient(90deg, #0f172a, #1e3a8a);
+}
+
+section {
+  padding: 40px;
+}
+
+footer {
+  padding: 20px;
+  background: #020617;
+}
